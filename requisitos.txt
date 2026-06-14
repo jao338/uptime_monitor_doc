@@ -1,0 +1,30 @@
+Requisitos
+
+Requisitos funcionais
+
+RF001 - Cadastrar URL
+RF002 - Atualizar URL
+RF003 - Remover URL
+RF004 - Listar URLs monitoradas
+RF005 - Executar verificação manual
+RF006 - Executar verificações automáticas
+RF007 - Registrar histórico
+RF008 - Registrar tempo de resposta
+RF009 - Registrar código HTTP
+RF010 - Calcular percentual de disponibilidade
+RF011 - Consultar histórico de falhas
+RF012 - Consultar últimas verificações
+RF013 - Popular dados de teste
+
+Não Funcionais
+
+RNF001 - Desenvolvido com Node.js e TypeScript
+RNF002 - Arquitetura baseada em Services
+RNF003 - Tipagem estrita
+RNF004 - Logs estruturados
+RNF005 - Testes unitários
+RNF006 - Código seguindo Clean Code
+RNF007 - Permitir futura integração com Redis
+RNF008 - Permitir futura integração com filas
+RNF009 - Permitir futura integração com notificações
+RNF010 - Utilizar ESLint e Prettier
